@@ -149,6 +149,7 @@ describe("VK GOLD Pre-Launch Informational Website", () => {
     ).toBeInTheDocument();
   });
 
+<<<<<<< HEAD
   it("shows the investment terms and non-offer notice on both home pages", () => {
     for (const [routePath, locale] of [["/", "en"], ["/ta", "ta"]] as const) {
       const { html } = renderSsr(routePath);
@@ -173,6 +174,8 @@ describe("VK GOLD Pre-Launch Informational Website", () => {
     }
   });
 
+=======
+>>>>>>> origin/main
   it("builds valid sitemap.xml with all bilingual URLs", () => {
     const xml = renderSitemap(new Date("2026-12-12T00:00:00Z"));
     expect(xml).toContain('<?xml version="1.0" encoding="UTF-8"?>');

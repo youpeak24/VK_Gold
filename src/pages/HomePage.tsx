@@ -11,7 +11,10 @@ import {
   HomeContactSection,
   HomeFactorsSection,
   HomeFaqSection,
+<<<<<<< HEAD
   HomeInvestmentSection,
+=======
+>>>>>>> origin/main
   HomePuritySection,
   HomeVisionSection,
 } from "@/components/home/HomeBottomSections";
@@ -32,7 +35,10 @@ export function HomePage({ locale }: { locale: Locale }) {
       <HomeFactorsSection locale={locale} />
       <HomeAwarenessSection locale={locale} />
       <HomeVisionSection locale={locale} />
+<<<<<<< HEAD
       <HomeInvestmentSection locale={locale} />
+=======
+>>>>>>> origin/main
       <HomeFaqSection locale={locale} />
       <HomeContactSection locale={locale} />
     </>

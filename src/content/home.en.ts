@@ -204,6 +204,7 @@ export const homeContentEn = {
     ],
     ctaLabel: "Read About Our Initiative",
   },
+<<<<<<< HEAD
   investmentOpportunity: {
     eyebrow: "09 · Investment Opportunity",
     title: "Partner With VK GOLD Through Our Franchise Model",
@@ -251,6 +252,10 @@ export const homeContentEn = {
   },
   faqPreview: {
     eyebrow: "10 · Frequently Asked Questions",
+=======
+  faqPreview: {
+    eyebrow: "09 · Frequently Asked Questions",
+>>>>>>> origin/main
     title: "Essential Questions at a Glance",
     subtitle: "Quick clarity on pledged gold, purity assessment, and our current pre-launch status.",
     viewAllLabel: "View All 12 Questions",
@@ -263,7 +268,11 @@ export const homeContentEn = {
     ] as const,
   },
   generalContact: {
+<<<<<<< HEAD
     eyebrow: "11 · General Contact Information",
+=======
+    eyebrow: "10 · General Contact Information",
+>>>>>>> origin/main
     title: "Connect for Informational Enquiries Only",
     notice:
       "Currently accepting general informational enquiries only. Gold purchases, loan settlements and financial transactions are not available.",

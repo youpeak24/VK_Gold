@@ -14,9 +14,12 @@ export const STATIC_ROUTE_PATHS: Record<Exclude<RouteKey, "educationArticle">, s
   disclaimer: "/disclaimer",
 };
 
+<<<<<<< HEAD
 /** Element id of the home page investment section, used as its link target. */
 export const INVESTMENT_SECTION_ID = "investment-opportunity";
 
+=======
+>>>>>>> origin/main
 export const EDUCATION_ARTICLE_BASE = "/gold-education";
 
 export const EDUCATION_ARTICLE_SLUGS = [

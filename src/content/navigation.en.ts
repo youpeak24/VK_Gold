@@ -23,7 +23,10 @@ export const navigationEn = {
     education: "Gold Education",
     faq: "FAQ",
     contact: "Contact Us",
+<<<<<<< HEAD
     investment: "Investment",
+=======
+>>>>>>> origin/main
     privacy: "Privacy Policy",
     terms: "Terms & Conditions",
     disclaimer: "Disclaimer",
