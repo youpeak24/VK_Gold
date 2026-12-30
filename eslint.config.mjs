@@ -13,4 +13,10 @@ export default tseslint.config(
     plugins: { "react-hooks": reactHooks },
     rules: reactHooks.configs.recommended.rules,
   },
+  {
+    // Plain browser scripts served as-is from public/.
+    files: ["public/**/*.js"],
+    languageOptions: { globals: { ...globals.browser, ...globals.serviceworker } },
+    rules: { "@typescript-eslint/no-unused-vars": ["error", { caughtErrors: "none" }] },
+  },
 );

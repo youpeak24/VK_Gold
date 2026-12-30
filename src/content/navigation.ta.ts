@@ -23,10 +23,7 @@ export const navigationTa = {
     education: "தங்கக் கல்வி மையம்",
     faq: "கேள்விகள்",
     contact: "தொடர்பு கொள்ள",
-<<<<<<< HEAD
     investment: "முதலீடு",
-=======
->>>>>>> origin/main
     privacy: "தனியுரிமைக் கொள்கை",
     terms: "விதிமுறைகள் மற்றும் நிபந்தனைகள்",
     disclaimer: "பொறுப்புத் துறப்பு",

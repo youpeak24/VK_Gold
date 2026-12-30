@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import {
   ArrowRight,
   Building2,
@@ -10,9 +9,6 @@ import {
   ShieldCheck,
   Users,
 } from "lucide-react";
-=======
-import { ArrowRight, CheckCircle2, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
->>>>>>> origin/main
 import { Link } from "react-router";
 import {
   brandConfig,
@@ -30,11 +26,7 @@ import {
 } from "@/components/ui/MotionPrimitives";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { getContent } from "@/content";
-<<<<<<< HEAD
 import { getLocalizedPath, INVESTMENT_SECTION_ID } from "@/lib/routes";
-=======
-import { getLocalizedPath } from "@/lib/routes";
->>>>>>> origin/main
 import type { Locale } from "@/types";
 
 export function HomePuritySection({ locale }: { locale: Locale }) {
@@ -238,7 +230,6 @@ export function HomeVisionSection({ locale }: { locale: Locale }) {
   );
 }
 
-<<<<<<< HEAD
 const INVESTMENT_SUPPORT_ICONS = {
   employees: Users,
   office: Building2,
@@ -327,8 +318,6 @@ export function HomeInvestmentSection({ locale }: { locale: Locale }) {
   );
 }
 
-=======
->>>>>>> origin/main
 export function HomeFaqSection({ locale }: { locale: Locale }) {
   const content = getContent(locale);
   const preview = content.home.faqPreview;

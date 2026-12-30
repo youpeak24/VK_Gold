@@ -5,7 +5,6 @@ import { Link, useLocation } from "react-router";
 import { BrandLogo } from "@/components/ui/BrandLogo";
 import { LanguageSwitcher } from "@/components/layout/LanguageSwitcher";
 import { getContent } from "@/content";
-<<<<<<< HEAD
 import { getLocalizedPath, INVESTMENT_SECTION_ID } from "@/lib/routes";
 import type { Locale, RouteKey } from "@/types";
 
@@ -31,13 +30,6 @@ const HEADER_LAYOUT = {
 export function SiteHeader({ locale }: { locale: Locale }) {
   const content = getContent(locale);
   const layout = HEADER_LAYOUT[locale];
-=======
-import { getLocalizedPath } from "@/lib/routes";
-import type { Locale, RouteKey } from "@/types";
-
-export function SiteHeader({ locale }: { locale: Locale }) {
-  const content = getContent(locale);
->>>>>>> origin/main
   const { pathname } = useLocation();
   const [mobileOpenForPath, setMobileOpenForPath] = useState<string | null>(null);
   const [guidesOpenForPath, setGuidesOpenForPath] = useState<string | null>(null);
@@ -78,11 +70,8 @@ export function SiteHeader({ locale }: { locale: Locale }) {
     return pathname === target || pathname.startsWith(`${target}/`);
   };
 
-<<<<<<< HEAD
   const investmentHref = `${getLocalizedPath("home", locale)}#${INVESTMENT_SECTION_ID}`;
 
-=======
->>>>>>> origin/main
   const guidesActive = isActive("goldBuying") || isActive("pledgedRelease");
 
   const linkClass = (active: boolean) =>
@@ -119,38 +108,26 @@ export function SiteHeader({ locale }: { locale: Locale }) {
           {content.navigation.skipToContent}
         </a>
 
-<<<<<<< HEAD
         <div
           className={`mx-auto flex items-center justify-between gap-2 px-4 py-3 sm:gap-4 sm:px-6 lg:px-8 ${layout.container}`}
         >
-=======
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
->>>>>>> origin/main
           <Link
             to={getLocalizedPath("home", locale)}
             className="group shrink-0"
             aria-label={`VK GOLD — ${content.navigation.nav.home}`}
           >
-<<<<<<< HEAD
             <BrandLogo
               locale={locale}
               variant="on-light"
               size="md"
               subtitleClassName={layout.subtitle}
             />
-=======
-            <BrandLogo locale={locale} variant="on-light" size="md" />
->>>>>>> origin/main
           </Link>
 
           {/* Desktop Navigation */}
           <nav
             aria-label="Primary"
-<<<<<<< HEAD
             className={`hidden items-center ${layout.nav}`}
-=======
-            className="hidden items-center gap-5 lg:flex xl:gap-6"
->>>>>>> origin/main
           >
             <Link to={getLocalizedPath("home", locale)} className={linkClass(isActive("home"))}>
               {content.navigation.nav.home}
@@ -262,7 +239,6 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             </Link>
           </nav>
 
-<<<<<<< HEAD
           {/* Investment Button + Language Switcher + Mobile Menu Toggle */}
           <div className="flex items-center gap-2.5">
             <Link
@@ -273,10 +249,6 @@ export function SiteHeader({ locale }: { locale: Locale }) {
               {content.navigation.nav.investment}
             </Link>
 
-=======
-          {/* Language Switcher + Mobile Menu Toggle */}
-          <div className="flex items-center gap-2.5">
->>>>>>> origin/main
             <LanguageSwitcher locale={locale} variant="on-light" />
 
             <button
@@ -291,11 +263,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
               onClick={() =>
                 setMobileOpenForPath((prev) => (prev === pathname ? null : pathname))
               }
-<<<<<<< HEAD
               className={`inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#C9A227]/40 bg-[#FFFFFF] text-[#081B33] transition-colors hover:bg-[#FAF8F3] ${layout.menu}`}
-=======
-              className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#C9A227]/40 bg-[#FFFFFF] text-[#081B33] transition-colors hover:bg-[#FAF8F3] lg:hidden"
->>>>>>> origin/main
             >
               {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
@@ -313,15 +281,9 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             animate={{ opacity: 1, height: "auto" }}
             exit={prefersReduced ? undefined : { opacity: 0, height: 0 }}
             transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
-<<<<<<< HEAD
             className={`absolute inset-x-0 top-full overflow-hidden border-b border-[#C9A227]/35 bg-[#FFFFFF] shadow-lg ${layout.menu}`}
           >
             <div className="mx-auto max-h-[calc(100dvh-7rem)] max-w-7xl space-y-1 overflow-y-auto px-4 py-4 sm:px-6">
-=======
-            className="overflow-hidden border-b border-[#C9A227]/35 bg-[#FFFFFF] shadow-lg lg:hidden"
-          >
-            <div className="mx-auto max-w-7xl space-y-1 px-4 py-4 sm:px-6">
->>>>>>> origin/main
               {(
                 [
                   "home",
@@ -361,7 +323,6 @@ export function SiteHeader({ locale }: { locale: Locale }) {
                   </Link>
                 );
               })}
-<<<<<<< HEAD
 
               <Link
                 to={investmentHref}
@@ -370,8 +331,6 @@ export function SiteHeader({ locale }: { locale: Locale }) {
               >
                 {content.navigation.nav.investment}
               </Link>
-=======
->>>>>>> origin/main
             </div>
           </motion.nav>
         )}

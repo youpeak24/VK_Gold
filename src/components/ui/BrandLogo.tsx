@@ -6,11 +6,8 @@ interface BrandLogoProps {
   locale: Locale;
   variant?: "on-light" | "on-navy";
   showSubtitle?: boolean;
-<<<<<<< HEAD
   /** Display utilities for the subtitle, e.g. to hide it at some widths. */
   subtitleClassName?: string;
-=======
->>>>>>> origin/main
   size?: "sm" | "md" | "lg";
 }
 
@@ -18,10 +15,7 @@ export function BrandLogo({
   locale,
   variant = "on-light",
   showSubtitle = true,
-<<<<<<< HEAD
   subtitleClassName = "",
-=======
->>>>>>> origin/main
   size = "md",
 }: BrandLogoProps) {
   const content = getContent(locale);
@@ -64,11 +58,7 @@ export function BrandLogo({
           <span
             className={`mt-1 whitespace-nowrap text-[10.5px] font-medium tracking-wide ${
               isNavy ? "text-[#E8D4A2]/85" : "text-[#4B5563]"
-<<<<<<< HEAD
             } ${subtitleClassName}`}
-=======
-            }`}
->>>>>>> origin/main
           >
             {content.navigation.brandSubtitle}
           </span>
